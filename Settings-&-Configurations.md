@@ -8,6 +8,9 @@ Find the line <br>
 this controls the max number of ships etc that are in each icon stack when they are stacked in the empire tree. you can raise this (default is 10) to a higher number. max recommended is 99, I use 1000 personally.
 
 These lines below control the maximum number of various particle effects that can exist at any one time (individual particles)
+
+For people, who have been experienced with crashing. This might fix your issue.<br>
+[Download Here](https://github.com/HAN-105/SOTE-Mods/blob/master/Large%20Adress%20Aware%20Fix.zip)
  
 This can be raised or lowered depending on your preference. remember that raising this will likely slow your machine down and reduce performance if your PC is not up to the task of rendering that much graphics at the same time.
 
