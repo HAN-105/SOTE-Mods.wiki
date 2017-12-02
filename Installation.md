@@ -1,4 +1,4 @@
-Simple installation guide for Sins of New Eden
+# Simple installation guide for Sins of New Eden
 
 1) Download & Unpack the RAR archive directly into the directory where your sins of a solar empire mods are located (typically in my documents/Username/Ironclad Games/Sins of a solar empire rebellion/Mods folder) 
 2) Run the game and select Mods in the main menu. 
